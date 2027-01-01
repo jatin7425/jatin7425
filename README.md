@@ -28,17 +28,6 @@ working on APIs, data pipelines and client projects in a vendor/staffing setup.
 **DevOps & Tools:** Docker, Nginx, Linux, Git, CI/CD, Swagger/OpenAPI, pytest
 
 ---
-
-## Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [Chat-App-with-Flask-React-Ollama](https://github.com/jatin7425/Chat-App-with-Flask-React-Ollama) | Full-stack AI chat app with multiple local models, chat history and profile-based conversations | Flask, React, Ollama |
-| [Django-Cric-Info](https://github.com/jatin7425/Django-Cric-Info) | Cricketer management system with auth, search, filtering, pagination, uploads and email notifications | Django |
-| [personal-portfolio](https://github.com/jatin7425/personal-portfolio) | My portfolio site: projects, skills and work | TypeScript |
-
----
-
 ## What I'm Working On
 - AI agents and RAG systems with LangGraph
 - Deeper FastAPI internals and async backend design
