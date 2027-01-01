@@ -40,8 +40,6 @@ Hiring for a backend/full-stack role, or need an API, dashboard or AI feature bu
 
 - **Email:** [jatinvishwakarma4310@gmail.com](mailto:jatinvishwakarma4310@gmail.com)
 - **LinkedIn:** [linkedin.com/in/jatin7425](https://linkedin.com/in/jatin7425)
-- **Instagram:** [instagram.com/jatinvishwakarma158](https://instagram.com/jatinvishwakarma158)
-- **Pinterest:** [pinterest.com/jatinvishwakarma4310](https://pinterest.com/jatinvishwakarma4310)
 
 ---
 
